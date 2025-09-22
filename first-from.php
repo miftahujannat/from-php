@@ -9,12 +9,12 @@
     <?php
     // define value and set emply value
     $fullname= $email= $gender= $comment= $age = "";
-    if($_SERVER["REQUEST_METHORD"]=="POST"){
-        $fullname = test_input($_post["name"]);
-        $email = test_input($_post["email"]);
-        $gender = test_input($_post["gender"]);
-        $comment = test_input($_post["comment"]);
-        $age = test_input($_post["age"]);
+    if($_SERVER["REQUEST_METHOD"]=="POST"){
+        $fullname = test_input($_POST["name"]);
+        $email = test_input($_POST["email"]);
+        $gender = test_input($_POST["gender"]);
+        $comment = test_input($_POST["comment"]);
+        $age = test_input($_POST["age"]);
     }
     function test_input($data) {
         $data = trim($data);
